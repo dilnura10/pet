@@ -1,0 +1,18 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: #f3e5f5; color: #333; }
+.container { max-width: 850px; margin: 0 auto; padding: 0 20px; }
+header { background: #8e24aa; color: #fff; padding: 15px 0; }
+header .container { display: flex; justify-content: space-between; align-items: center; }
+header nav a { color: #fff; text-decoration: none; margin-left: 20px; }
+.hero { background: #6a1b9a; color: #fff; padding: 50px 0; text-align: center; }
+.hero h2 { font-size: 28px; margin-bottom: 10px; }
+.products { padding: 50px 0; background: #fff; margin: 20px 0; }
+.products h3 { text-align: center; margin-bottom: 25px; }
+.grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; }
+.card { background: #f3e5f5; padding: 20px; border-radius: 8px; text-align: center; border: 2px solid #8e24aa; }
+.card h4 { color: #6a1b9a; margin-bottom: 8px; }
+.card .price { color: #8e24aa; font-weight: 700; }
+.contact { background: #8e24aa; color: #fff; padding: 30px 0; text-align: center; }
+.contact p { margin-bottom: 8px; }
+footer { background: #4a148c; color: #ce93d8; padding: 15px 0; text-align: center; }
+@media (max-width: 600px) { .grid { grid-template-columns: repeat(2, 1fr); } }
